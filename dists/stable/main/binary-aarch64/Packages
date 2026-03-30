@@ -1,0 +1,37 @@
+Package: c-ares
+Installed-Size: 1100
+Maintainer: @termux
+Architecture: aarch64
+Version: 1.34.6
+Replaces: c-ares-dev
+Depends: resolv-conf
+Breaks: c-ares-dev
+Filename: pool/main/c/c-ares/c-ares_1.34.6_aarch64.deb
+Size: 192112
+MD5sum: b106475d62b35ff37d276f9721fd26ce
+SHA1: 903e5a0ea3038b651dd2c8a2b3121fbabb083c52
+SHA256: 8d965a1852886a94af88fd597e077d0179ffa1d1e94e441831263c981954b675
+SHA512: 80157138e1400a437e5cba005f3958af93f1ab14c6dd0e1ff74ec13991ed5db20ca8b3d3af3ac088e1e305988cf9d611f165bc58da9792c38f23c8ba87f54941
+Description: Library for asynchronous DNS requests (including name resolves)
+Homepage: https://c-ares.org/
+
+Package: nodejs-lts
+Installed-Size: 46568
+Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
+Architecture: aarch64
+Version: 24.14.1
+Replaces: nodejs-current, nodejs-dev
+Depends: libc++, openssl, c-ares, libicu, libsqlite, zlib
+Recommends: npm
+Suggests: clang, make, pkg-config, python
+Conflicts: nodejs, nodejs-current
+Breaks: nodejs-dev
+Filename: pool/main/n/nodejs-lts/nodejs-lts_24.14.1_aarch64.deb
+Size: 9643980
+MD5sum: 7b0bb6140b1853bb3c878db2b85c684f
+SHA1: 4e97ba2812781b8f531c52efb043cad7bd7a4ea1
+SHA256: 2deaa0a19a638d73ae927235808b4f002bf2c692b55c4611fcd71d515770f682
+SHA512: 163458468ee9fbabe5039abb1e019e42177276f14e2e367f0c04d957c682f04c03466c61a2e29ada45167010913abad422e28891d89a990f019fada3b92cf4e6
+Description: Open Source, cross-platform JavaScript runtime environment
+Homepage: https://nodejs.org/
+
